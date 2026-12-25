@@ -378,7 +378,7 @@
       const waPhone = normalizeWhatsAppPhone(s.phone);
       const dateStr = getTodayArabic();
       const message = `تحية طيبة من إدارة مدرسة باقور الثانوية المشتركة،
-نود إبلاغكم بأن الطالبة (${s.name}) - (${s.track}) - غائبة اليوم الموافق ${dateStr}.
+نود إبلاغكم بغياب الطالب/ة (${s.name}) - (${s.track}) - اليوم الموافق ${dateStr}.
 نرجو الاطمئنان والتواصل مع الإدارة عند الحاجة.`;
       const url = `https://wa.me/${waPhone}?text=${encodeURIComponent(message)}`;
 
